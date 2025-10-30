@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.production
+**/.env
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+backend/dist/
+backend/build/
+
+# iOS
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xcworkspace
+ios/Pods/
+
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+.gradle/
+build/
+local.properties
