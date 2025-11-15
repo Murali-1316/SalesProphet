@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
 const { execFile } = require('child_process');
@@ -10,7 +11,7 @@ const PORT = 5000;
 app.use(cors());
 app.use(express.json());
 
-mongoose.connect('mongodb+srv://murali1316:murali1316@cluster0.8ji869q.mongodb.net/?appName=Cluster0')
+mongoose.connect(process.env.MONGODB_URI)
   .then(() => console.log("✅ MongoDB connection successful"))
   .catch((err) => console.error("❌ MongoDB connection failed", err));
 
